@@ -2,6 +2,8 @@ Welcome to the hadui wiki!
 ---
 
 ```shell
+git clone https://github.com/complyue/hadui-demo
+cd hadui-demo
 stack build --exec hadui
 ```
 
