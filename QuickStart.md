@@ -99,6 +99,9 @@ stack build --exec hadui-dev
 > backend process will be restarted, and changed project source
 > get recompiled automatically.
 
+![hadui-demo-fe](https://user-images.githubusercontent.com/15646573/67366682-88340e80-f5a6-11e9-94b7-ed6c66cf428e.png)
+![hadui-demo-be](https://user-images.githubusercontent.com/15646573/67366681-88340e80-f5a6-11e9-99ea-a74e6ec54144.png)
+
 - optionally, customize front UI for your project, by creating a
   `hadui` folder besides your `stack.yaml`.
 
