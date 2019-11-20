@@ -1,0 +1,30 @@
+# Nix Installation Suggestions
+
+If you haven't installed [Nix](https://nixos.org/nix) and
+is just going to, here's the suggestion:
+
+The default Nix install script will _sudo_ create the folder
+`/nix` then _chown_ to you os account, this is the `store`
+Nix will populate all source/binary payloads into, be noted
+that the folder `/nix` will easily go **30+ GB** in your
+daily development works.
+
+So if you have a tight root partition barely to hold all
+that large data, you'd better allocate a separate
+partition/volume and mount to `/nix` before actually
+run Nix's installation script.
+
+I do allocate one in APFS like this:
+
+![NixPartitionInDiskUtils](https://user-images.githubusercontent.com/15646573/69213117-2911eb80-0b9e-11ea-8089-2b14e36692d4.png)
+
+and have it mounted automatically by `sudo vifs` and add
+a line like:
+```bash
+LABEL=Nix /nix apfs rw,noatime
+```
+
+And for Linux it's better done by adding an LVM.
+
+After that, you can go https://nixos.org/nix/download.html
+and use the one-liner installer there.
