@@ -26,5 +26,6 @@ LABEL=Nix /nix apfs rw,noatime
 
 And for Linux it's better done by adding an LVM.
 
-After that, you can go https://nixos.org/nix/download.html
+After done that, or not if you are not worrying about
+your root partition, go https://nixos.org/nix/download.html
 and use the one-liner installer there.
