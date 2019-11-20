@@ -18,11 +18,13 @@ I do allocate one in APFS like this:
 
 ![NixPartitionInDiskUtils](https://user-images.githubusercontent.com/15646573/69213117-2911eb80-0b9e-11ea-8089-2b14e36692d4.png)
 
-and have it mounted automatically by `sudo vifs` and add
-a line like:
+and _sudo_ create `/nix`, have it mounted automatically by
+`sudo vifs` then add a line like:
 ```bash
 LABEL=Nix /nix apfs rw,noatime
 ```
+then _sudo_ `mount /nix` followed by `df -h /nix` to 
+verify the mountpoint & capacity works as expected.
 
 And for Linux it's better done by adding an LVM.
 
