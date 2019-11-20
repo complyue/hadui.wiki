@@ -4,10 +4,10 @@ If you haven't installed [Nix](https://nixos.org/nix) and
 is just going to, here's the suggestion:
 
 The default Nix install script will _sudo_ create the folder
-`/nix` then _chown_ to you os account, this is the `store`
+`/nix` then _chown_ to your os account, this is the `store`
 Nix will populate all source/binary payloads into, be noted
-that the folder `/nix` will easily go **30+ GB** in your
-daily development works.
+that the folder `/nix` will easily go **30+ GB** as your go
+with your daily development.
 
 So if you have a tight root partition barely to hold all
 that large data, you'd better allocate a separate
