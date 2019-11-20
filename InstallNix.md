@@ -1,7 +1,7 @@
 # Nix Installation Suggestions
 
 If you haven't installed [Nix](https://nixos.org/nix) and
-is just going to, here's the suggestion:
+is just about to, here's the suggestion:
 
 The default Nix install script will _sudo_ create the folder
 `/nix` then _chown_ to your os account, this is the `store`
