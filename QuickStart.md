@@ -1,5 +1,8 @@
 ## Quick Start
 
+Update: this is out-dated already, there're 3 flavors of scaffold
+as instructed in the home page, please update here as you see fit.
+
 - create a stack project with `hadui` as one of its dependencies,
   in its `package.yaml` like:
 
